@@ -2,11 +2,6 @@
 <div align="center"> <img src="https://github.com/platane/snk/raw/output/github-contribution-grid-snake.svg" alt="Snake Animation" /> </div>
 
 
-<!-- ==================== SNAKE ANIMATION ==================== -->
-
-<div align="center">
-  <img src="https://github.com/RaziaMohseni/RaziaMohseni/raw/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
-</div>
 
 <br><br>
 
